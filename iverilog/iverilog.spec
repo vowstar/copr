@@ -7,7 +7,7 @@
 %global sshort0 %{expand:%%{lua:print(('%{schash0}'):sub(1,8))}}
 
 Name:           iverilog
-Version:        13.0
+Version:        14.0
 Release:        %{scdate0}.%{pkgvers}.git%{sshort0}%{?dist}
 Summary:        Icarus Verilog is a verilog compiler and simulator
 License:        GPLv2
@@ -59,7 +59,7 @@ make -C vvp DESTDIR=%{buildroot} installman
 
 
 %changelog
-* Fri Dec 18 2026 vowstar <vowstar@gmail.com> - 13.0
+* Fri Dec 18 2026 vowstar <vowstar@gmail.com> - 14.0
 - Update git pin to upstream 7daf88cf (PR 2081 scope-index signal lookup)
 
 * Tue Sep 22 2026 Cristian Balint <cristian.balint@gmail.com> - 13.0
