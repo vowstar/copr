@@ -45,6 +45,7 @@ make    prefix=%{buildroot}%{_prefix} \
         libdir=%{buildroot}%{_libdir} \
         libdir64=%{buildroot}%{_libdir} \
         includedir=%{buildroot}%{_includedir} \
+        ivl_includedir=%{buildroot}%{_includedir}/iverilog \
         mandir=%{buildroot}%{_mandir}  \
         vpidir=%{buildroot}%{_libdir}/ivl/ \
         INSTALL="install -p" \
@@ -59,7 +60,7 @@ install
 %{_libdir}/ivl
 %{_mandir}/man1/*
 # headers for PLI: This is intended to be used by the user.
-%{_includedir}/*.h
+%{_includedir}/iverilog/
 # RHBZ 480531
 %{_libdir}/*.a
 
