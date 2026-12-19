@@ -40,24 +40,17 @@ make %{?_smp_mflags}
 
 
 %install
-make    prefix=%{buildroot}%{_prefix} \
-        bindir=%{buildroot}%{_bindir} \
-        libdir=%{buildroot}%{_libdir} \
-        libdir64=%{buildroot}%{_libdir} \
-        includedir=%{buildroot}%{_includedir} \
-        ivl_includedir=%{buildroot}%{_includedir}/iverilog \
-        mandir=%{buildroot}%{_mandir}  \
-        vpidir=%{buildroot}%{_libdir}/ivl/ \
-        INSTALL="install -p" \
-install
+%make_install
 
 
 %files
 %doc README.md
 %doc examples/
+%{_docdir}/iverilog/vvp.pdf
 %license COPYING
 %{_bindir}/*
 %{_libdir}/ivl
+%{_libdir}/pkgconfig/libvvp.pc
 %{_mandir}/man1/*
 # headers for PLI: This is intended to be used by the user.
 %{_includedir}/iverilog/
