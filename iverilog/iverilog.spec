@@ -41,12 +41,12 @@ make %{?_smp_mflags}
 
 %install
 %make_install
+make -C vvp DESTDIR=%{buildroot} installman
 
 
 %files
 %doc README.md
 %doc examples/
-%{_docdir}/iverilog/vvp.pdf
 %license COPYING
 %{_bindir}/*
 %{_libdir}/ivl
