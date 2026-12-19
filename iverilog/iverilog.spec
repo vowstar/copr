@@ -1,13 +1,13 @@
 %global pkgvers 0
-%global scdate0 20260301
-%global schash0 dfeee909ed9f20b4870dd93423156c0170c0e1ff
+%global scdate0 20261218
+%global schash0 7daf88cf8f3d5f678d0b3979c93b3f8cf3356759
 %global branch0 master
 %global source0 https://github.com/steveicarus/iverilog.git
 
 %global sshort0 %{expand:%%{lua:print(('%{schash0}'):sub(1,8))}}
 
 Name:           iverilog
-Version:        %(curl -s https://raw.githubusercontent.com/steveicarus/iverilog/%{schash0}/version_base.h | grep "define VERSION_M" | grep -o '[^ ]*$' | sed ':a;N;$!ba;s/\n/./g')
+Version:        13.0
 Release:        %{scdate0}.%{pkgvers}.git%{sshort0}%{?dist}
 Summary:        Icarus Verilog is a verilog compiler and simulator
 License:        GPLv2
@@ -65,6 +65,9 @@ install
 
 
 %changelog
+* Fri Dec 18 2026 vowstar <vowstar@gmail.com> - 13.0
+- Update git pin to upstream 7daf88cf (PR 2081 scope-index signal lookup)
+
 * Tue Sep 22 2026 Cristian Balint <cristian.balint@gmail.com> - 13.0
 - Update git pin to upstream v13_0 (dfeee909)
 
